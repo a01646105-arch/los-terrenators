@@ -1,1 +1,2 @@
-# los-terrenators amogus
+# Los Terrenators
+Trabajos hechos para la clase de sistemas embebidos avanzados...
