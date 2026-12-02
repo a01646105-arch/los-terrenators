@@ -87,9 +87,8 @@ In the completed Monitoring Station (`Step 6.c` and Extra Challenges), the syste
 * **Step 3 – Keypad Configuration:** [Watch Video](https://youtube.com/shorts/GAbVKqZVwtE)
 * **Step 4 – Hardware Alarm Interrupt:** [Watch Video](https://youtube.com/shorts/NIZrc7qPIAY)
 * **Step 5 & 6 – Complete I²C/SPI Monitoring Station:** [Watch Video](https://youtube.com/shorts/U4i3_f2l7WM)
-* **Extra Challenges 1 – BME280 Full Weather:** 
-<img width="960" height="1280" alt="Extra2" src="https://github.com/user-attachments/assets/88021ea2-d77b-413a-ae89-358acd13d7de" />
-* **Extra Challenge 2 – HC-SR04 Integration:** [Watch Video](#)
+* **Extra Challenges 1 – BME280 Full Weather:** [Watch Video](https://youtube.com/shorts/qpHXUzgN_bc)
+* **Extra Challenge 2 – HC-SR04 Integration:** <img width="960" height="1280" alt="Extra2" src="https://github.com/user-attachments/assets/88021ea2-d77b-413a-ae89-358acd13d7de" />
 * **Extra Challenge 3 – Temp Threshold Warning:** [Watch Video](https://youtube.com/shorts/IWAq3VrA7vI)
 
 ---
